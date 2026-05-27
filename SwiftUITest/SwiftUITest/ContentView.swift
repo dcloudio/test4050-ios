@@ -29,7 +29,7 @@ struct View4050Text: View {
     var body: some View {
         VStack(spacing: 0) {
             Button(action: addTapped) {
-                Text("同屏显示4050个元素")
+                Text("同屏显示4050个元素-SwiftUI")
                     .foregroundColor(.white)
                     .frame(maxWidth: .infinity)
                     .frame(height: 48)

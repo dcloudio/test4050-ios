@@ -5,7 +5,7 @@ class Test4050TextViewController: UIViewController {
     
     lazy var addButton: UIButton = {
         var config = UIButton.Configuration.filled()
-        config.title = "同屏显示4050个元素"
+        config.title = "同屏显示4050个元素-UIKit"
         config.baseBackgroundColor = .systemBlue
         config.cornerStyle = .medium
         
